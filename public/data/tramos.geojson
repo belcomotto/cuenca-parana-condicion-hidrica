@@ -11144,7 +11144,7 @@
         "tendencia": "crece",
         "level_m": 3.84,
         "level_condicion": "aguas medias",
-        "discharge_m3s": 3838.0583,
+        "discharge_m3s": 3451.1406,
         "discharge_condicion": null,
         "fecha": "2026-11-28T03:00:00Z"
       }
@@ -13195,7 +13195,7 @@
         "tendencia": "crece",
         "level_m": 4.85,
         "level_condicion": "aguas medias",
-        "discharge_m3s": 3331.2346,
+        "discharge_m3s": 3577.305,
         "discharge_condicion": null,
         "fecha": "2026-11-28T03:00:00Z"
       }
