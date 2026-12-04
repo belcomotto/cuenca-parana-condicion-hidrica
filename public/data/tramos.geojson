@@ -2560,12 +2560,12 @@
         "condicion": "aguas medias altas",
         "percentil": 25,
         "color": "#cfe2f3",
-        "tendencia": "crece",
-        "level_m": 1.8,
+        "tendencia": "baja",
+        "level_m": 1.7,
         "level_condicion": null,
-        "discharge_m3s": 2418.5369,
+        "discharge_m3s": 2274.231,
         "discharge_condicion": "aguas medias altas",
-        "fecha": "2026-12-03T03:00:00Z"
+        "fecha": "2026-12-04T03:00:00Z"
       }
     },
     {
@@ -8304,11 +8304,11 @@
         "percentil": 25,
         "color": "#cfe2f3",
         "tendencia": "baja",
-        "level_m": 21.5,
+        "level_m": 21.1,
         "level_condicion": "aguas medias altas",
         "discharge_m3s": null,
         "discharge_condicion": null,
-        "fecha": "2026-12-03T03:00:00Z"
+        "fecha": "2026-12-04T03:00:00Z"
       }
     },
     {
@@ -9655,11 +9655,11 @@
         "percentil": 25,
         "color": "#cfe2f3",
         "tendencia": "crece",
-        "level_m": 6.34,
+        "level_m": 6.36,
         "level_condicion": "aguas medias altas",
-        "discharge_m3s": 28286.145,
+        "discharge_m3s": 28379.752,
         "discharge_condicion": "aguas medias altas",
-        "fecha": "2026-12-03T03:00:00Z"
+        "fecha": "2026-12-04T03:00:00Z"
       }
     },
     {
@@ -11138,15 +11138,15 @@
       "properties": {
         "reach": "Puerto Pilcomayo - Puerto Formosa",
         "river": "Paraguay",
-        "condicion": "aguas medias",
-        "percentil": 50,
-        "color": "#fff2cc",
+        "condicion": "aguas medias altas",
+        "percentil": 25,
+        "color": "#cfe2f3",
         "tendencia": "crece",
-        "level_m": 4.96,
-        "level_condicion": "aguas medias",
-        "discharge_m3s": 4457.3794,
+        "level_m": 5.17,
+        "level_condicion": "aguas medias altas",
+        "discharge_m3s": 4663.233,
         "discharge_condicion": null,
-        "fecha": "2026-12-03T03:00:00Z"
+        "fecha": "2026-12-04T03:00:00Z"
       }
     },
     {
@@ -13193,11 +13193,11 @@
         "percentil": 50,
         "color": "#fff2cc",
         "tendencia": "crece",
-        "level_m": 5.6,
+        "level_m": 5.75,
         "level_condicion": "aguas medias",
-        "discharge_m3s": 4265.1865,
+        "discharge_m3s": 4403.4697,
         "discharge_condicion": null,
-        "fecha": "2026-12-03T03:00:00Z"
+        "fecha": "2026-12-04T03:00:00Z"
       }
     },
     {
@@ -16402,15 +16402,15 @@
       "properties": {
         "reach": "Yacyreta - Corrientes",
         "river": "Paraná (medio)",
-        "condicion": "aguas altas",
-        "percentil": 5,
-        "color": "#6fa8dc",
+        "condicion": "aguas medias altas",
+        "percentil": 25,
+        "color": "#cfe2f3",
         "tendencia": "baja",
         "level_m": null,
         "level_condicion": null,
-        "discharge_m3s": 24000,
-        "discharge_condicion": "aguas altas",
-        "fecha": "2026-12-03T03:00:00Z"
+        "discharge_m3s": 22200,
+        "discharge_condicion": "aguas medias altas",
+        "fecha": "2026-12-04T03:00:00Z"
       }
     }
   ]
