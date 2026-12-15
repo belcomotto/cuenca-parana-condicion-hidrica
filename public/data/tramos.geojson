@@ -11138,13 +11138,13 @@
       "properties": {
         "reach": "Puerto Pilcomayo - Puerto Formosa",
         "river": "Paraguay",
-        "condicion": "aguas medias altas",
-        "percentil": 25,
-        "color": "#cfe2f3",
-        "tendencia": "permanece",
-        "level_m": 6.86,
-        "level_condicion": "aguas medias altas",
-        "discharge_m3s": 6525.5303,
+        "condicion": "aguas altas",
+        "percentil": 5,
+        "color": "#6fa8dc",
+        "tendencia": "crece",
+        "level_m": 7.28,
+        "level_condicion": "aguas altas",
+        "discharge_m3s": 7046.766,
         "discharge_condicion": null,
         "fecha": "2026-12-14T03:00:00Z"
       }
