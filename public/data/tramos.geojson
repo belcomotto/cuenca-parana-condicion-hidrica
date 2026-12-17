@@ -13192,10 +13192,10 @@
         "condicion": "aguas medias altas",
         "percentil": 25,
         "color": "#cfe2f3",
-        "tendencia": "permanece",
-        "level_m": 7.77,
+        "tendencia": "crece",
+        "level_m": 7.94,
         "level_condicion": "aguas medias altas",
-        "discharge_m3s": 6284.9736,
+        "discharge_m3s": 6444.766,
         "discharge_condicion": null,
         "fecha": "2026-12-17T03:00:00Z"
       }
