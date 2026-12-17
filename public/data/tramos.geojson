@@ -2561,11 +2561,11 @@
         "percentil": 5,
         "color": "#6fa8dc",
         "tendencia": "crece",
-        "level_m": 3,
+        "level_m": 3.1,
         "level_condicion": null,
-        "discharge_m3s": 4447.6006,
+        "discharge_m3s": 4585.423,
         "discharge_condicion": "aguas altas",
-        "fecha": "2026-12-16T03:00:00Z"
+        "fecha": "2026-12-17T03:00:00Z"
       }
     },
     {
@@ -8304,11 +8304,11 @@
         "percentil": 5,
         "color": "#6fa8dc",
         "tendencia": "crece",
-        "level_m": 28.4,
+        "level_m": 29.7,
         "level_condicion": "aguas altas",
         "discharge_m3s": null,
         "discharge_condicion": null,
-        "fecha": "2026-12-16T03:00:00Z"
+        "fecha": "2026-12-17T03:00:00Z"
       }
     },
     {
@@ -9655,11 +9655,11 @@
         "percentil": 5,
         "color": "#6fa8dc",
         "tendencia": "crece",
-        "level_m": 6.9,
+        "level_m": 7.2,
         "level_condicion": "aguas altas",
-        "discharge_m3s": 30969.16,
+        "discharge_m3s": 32459.38,
         "discharge_condicion": "aguas altas",
-        "fecha": "2026-12-16T03:00:00Z"
+        "fecha": "2026-12-17T03:00:00Z"
       }
     },
     {
@@ -11142,11 +11142,11 @@
         "percentil": 5,
         "color": "#6fa8dc",
         "tendencia": "crece",
-        "level_m": 7.73,
+        "level_m": 7.94,
         "level_condicion": "aguas altas",
-        "discharge_m3s": 7631.8228,
+        "discharge_m3s": 7914.3765,
         "discharge_condicion": null,
-        "fecha": "2026-12-16T03:00:00Z"
+        "fecha": "2026-12-17T03:00:00Z"
       }
     },
     {
@@ -13192,12 +13192,12 @@
         "condicion": "aguas medias altas",
         "percentil": 25,
         "color": "#cfe2f3",
-        "tendencia": "crece",
+        "tendencia": "permanece",
         "level_m": 7.77,
         "level_condicion": "aguas medias altas",
         "discharge_m3s": 6284.9736,
         "discharge_condicion": null,
-        "fecha": "2026-12-16T03:00:00Z"
+        "fecha": "2026-12-17T03:00:00Z"
       }
     },
     {
@@ -16405,12 +16405,12 @@
         "condicion": "aguas altas",
         "percentil": 5,
         "color": "#6fa8dc",
-        "tendencia": "crece",
+        "tendencia": "baja",
         "level_m": null,
         "level_condicion": null,
-        "discharge_m3s": 39800,
+        "discharge_m3s": 39200,
         "discharge_condicion": "aguas altas",
-        "fecha": "2026-12-16T03:00:00Z"
+        "fecha": "2026-12-17T03:00:00Z"
       }
     }
   ]
