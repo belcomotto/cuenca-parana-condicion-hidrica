@@ -2557,15 +2557,15 @@
       "properties": {
         "reach": "Andresito - Desembocadura",
         "river": "Iguazú",
-        "condicion": "aguas medias altas",
-        "percentil": 25,
-        "color": "#cfe2f3",
-        "tendencia": "baja",
-        "level_m": 2.2,
+        "condicion": "aguas altas",
+        "percentil": 5,
+        "color": "#6fa8dc",
+        "tendencia": "crece",
+        "level_m": 4,
         "level_condicion": null,
-        "discharge_m3s": 3033.888,
-        "discharge_condicion": "aguas medias altas",
-        "fecha": "2026-12-19T03:00:00Z"
+        "discharge_m3s": 6557.8853,
+        "discharge_condicion": "aguas altas",
+        "fecha": "2026-12-20T03:00:00Z"
       }
     },
     {
@@ -8304,11 +8304,11 @@
         "percentil": 5,
         "color": "#6fa8dc",
         "tendencia": "crece",
-        "level_m": 31.7,
+        "level_m": 32.8,
         "level_condicion": "aguas altas",
         "discharge_m3s": null,
         "discharge_condicion": null,
-        "fecha": "2026-12-19T03:00:00Z"
+        "fecha": "2026-12-20T03:00:00Z"
       }
     },
     {
@@ -9655,11 +9655,11 @@
         "percentil": 5,
         "color": "#6fa8dc",
         "tendencia": "crece",
-        "level_m": 7.8,
+        "level_m": 7.95,
         "level_condicion": "aguas altas",
-        "discharge_m3s": 35550.52,
+        "discharge_m3s": 36346.367,
         "discharge_condicion": "aguas altas",
-        "fecha": "2026-12-19T03:00:00Z"
+        "fecha": "2026-12-20T03:00:00Z"
       }
     },
     {
@@ -11142,11 +11142,11 @@
         "percentil": 5,
         "color": "#6fa8dc",
         "tendencia": "crece",
-        "level_m": 8.39,
+        "level_m": 8.66,
         "level_condicion": "aguas altas",
-        "discharge_m3s": 8540.511,
+        "discharge_m3s": 8929.85,
         "discharge_condicion": null,
-        "fecha": "2026-12-19T03:00:00Z"
+        "fecha": "2026-12-20T03:00:00Z"
       }
     },
     {
@@ -13189,15 +13189,15 @@
       "properties": {
         "reach": "Puerto Formosa - Desembocadura",
         "river": "Paraguay",
-        "condicion": "aguas medias altas",
-        "percentil": 25,
-        "color": "#cfe2f3",
+        "condicion": "aguas altas",
+        "percentil": 5,
+        "color": "#6fa8dc",
         "tendencia": "crece",
-        "level_m": 8.56,
-        "level_condicion": "aguas medias altas",
-        "discharge_m3s": 7029.205,
+        "level_m": 8.78,
+        "level_condicion": "aguas altas",
+        "discharge_m3s": 7237.189,
         "discharge_condicion": null,
-        "fecha": "2026-12-19T03:00:00Z"
+        "fecha": "2026-12-20T03:00:00Z"
       }
     },
     {
@@ -16405,12 +16405,12 @@
         "condicion": "aguas altas",
         "percentil": 5,
         "color": "#6fa8dc",
-        "tendencia": "baja",
+        "tendencia": "crece",
         "level_m": null,
         "level_condicion": null,
-        "discharge_m3s": 38000,
+        "discharge_m3s": 38400,
         "discharge_condicion": "aguas altas",
-        "fecha": "2026-12-19T03:00:00Z"
+        "fecha": "2026-12-20T03:00:00Z"
       }
     }
   ]
