@@ -2557,15 +2557,15 @@
       "properties": {
         "reach": "Andresito - Desembocadura",
         "river": "Iguazú",
-        "condicion": "aguas altas",
-        "percentil": 5,
-        "color": "#6fa8dc",
+        "condicion": "aguas medias altas",
+        "percentil": 25,
+        "color": "#cfe2f3",
         "tendencia": "baja",
-        "level_m": 2.9,
+        "level_m": 2,
         "level_condicion": null,
-        "discharge_m3s": 4276.294,
-        "discharge_condicion": "aguas altas",
-        "fecha": "2026-12-22T03:00:00Z"
+        "discharge_m3s": 2718.587,
+        "discharge_condicion": "aguas medias altas",
+        "fecha": "2026-12-23T03:00:00Z"
       }
     },
     {
@@ -8304,11 +8304,11 @@
         "percentil": 5,
         "color": "#6fa8dc",
         "tendencia": "baja",
-        "level_m": 33.1,
+        "level_m": 33,
         "level_condicion": "aguas altas",
         "discharge_m3s": null,
         "discharge_condicion": null,
-        "fecha": "2026-12-22T03:00:00Z"
+        "fecha": "2026-12-23T03:00:00Z"
       }
     },
     {
@@ -9655,11 +9655,11 @@
         "percentil": 5,
         "color": "#6fa8dc",
         "tendencia": "crece",
-        "level_m": 8.08,
+        "level_m": 8.13,
         "level_condicion": "aguas altas",
-        "discharge_m3s": 37043.562,
+        "discharge_m3s": 37313.562,
         "discharge_condicion": "aguas altas",
-        "fecha": "2026-12-22T03:00:00Z"
+        "fecha": "2026-12-23T03:00:00Z"
       }
     },
     {
@@ -11142,11 +11142,11 @@
         "percentil": 5,
         "color": "#6fa8dc",
         "tendencia": "crece",
-        "level_m": 8.99,
+        "level_m": 9.13,
         "level_condicion": "aguas altas",
-        "discharge_m3s": 12222.361,
+        "discharge_m3s": 12523.604,
         "discharge_condicion": null,
-        "fecha": "2026-12-22T03:00:00Z"
+        "fecha": "2026-12-23T03:00:00Z"
       }
     },
     {
@@ -13193,11 +13193,11 @@
         "percentil": 5,
         "color": "#6fa8dc",
         "tendencia": "crece",
-        "level_m": 9.3,
+        "level_m": 9.54,
         "level_condicion": "aguas altas",
-        "discharge_m3s": 7729.976,
+        "discharge_m3s": 7957.959,
         "discharge_condicion": null,
-        "fecha": "2026-12-22T03:00:00Z"
+        "fecha": "2026-12-23T03:00:00Z"
       }
     },
     {
@@ -16405,12 +16405,12 @@
         "condicion": "aguas altas",
         "percentil": 5,
         "color": "#6fa8dc",
-        "tendencia": "baja",
+        "tendencia": "crece",
         "level_m": null,
         "level_condicion": null,
-        "discharge_m3s": 35700,
+        "discharge_m3s": 36800,
         "discharge_condicion": "aguas altas",
-        "fecha": "2026-12-22T03:00:00Z"
+        "fecha": "2026-12-23T03:00:00Z"
       }
     }
   ]
