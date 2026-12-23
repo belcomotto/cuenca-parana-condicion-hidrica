@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:56:29.999Z",
+  "generatedAt": "2026-12-23T08:16:13.700Z",
   "totalStations": 62,
   "droppedNotTransmitting": 6,
   "byRiver": {
@@ -33,12 +33,7 @@
     "INA": 44,
     "MADES": 18
   },
-  "stationsWithForecast": [
-    "Puerto Pilcomayo",
-    "Puerto Formosa",
-    "Corrientes",
-    "Barranqueras"
-  ],
+  "stationsWithForecast": [],
   "reachesFound": [
     "Andresito - Desembocadura",
     "Puerto Iguazu - Yacyreta",
@@ -61,7 +56,7 @@
       "lon": -58.1619444444444,
       "lat": -26.1830555555556,
       "status": "ok",
-      "last_reading_date": "2026-12-22T16:00:00",
+      "last_reading_date": "2026-12-22T20:00:00",
       "days_since_reading": 0,
       "level_m": 9.21,
       "discharge_m3s": null,
@@ -174,9 +169,9 @@
       "lon": -57.6502777777778,
       "lat": -25.3719444444444,
       "status": "ok",
-      "last_reading_date": "2026-12-22T16:00:00",
+      "last_reading_date": "2026-12-22T20:00:00",
       "days_since_reading": 0,
-      "level_m": 9.04,
+      "level_m": 9.06,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -184,7 +179,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 3.71,
+      "trend_change": 3.72,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -269,7 +264,7 @@
         },
         {
           "date": "2026-12-22",
-          "value": 9.04
+          "value": 9.06
         }
       ],
       "forecast": null
@@ -287,9 +282,9 @@
       "lon": -54.4213888888889,
       "lat": -25.6766666666667,
       "status": "ok",
-      "last_reading_date": "2026-12-22T16:00:00",
+      "last_reading_date": "2026-12-22T20:00:00",
       "days_since_reading": 0,
-      "level_m": 2.24,
+      "level_m": 2.08,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -297,7 +292,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 0.7,
+      "trend_change": 0.65,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -382,7 +377,7 @@
         },
         {
           "date": "2026-12-22",
-          "value": 2.24
+          "value": 2.08
         }
       ],
       "forecast": null
@@ -405,7 +400,7 @@
       "last_reading_date": "2026-12-22T20:00:00",
       "days_since_reading": 0,
       "level_m": 2.15,
-      "discharge_m3s": 4344.2,
+      "discharge_m3s": 4413.65,
       "rain_mm": 0,
       "temp_c": null,
       "wind_kmh": null,
@@ -517,9 +512,9 @@
       "lon": -59.3625,
       "lat": -26.3341666666667,
       "status": "ok",
-      "last_reading_date": "2026-12-22T17:00:00",
+      "last_reading_date": "2026-12-22T21:00:00",
       "days_since_reading": 0,
-      "level_m": 3.73,
+      "level_m": 3.79,
       "discharge_m3s": null,
       "rain_mm": 0,
       "temp_c": null,
@@ -527,7 +522,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 0.69,
+      "trend_change": 0.71,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -612,7 +607,7 @@
         },
         {
           "date": "2026-12-22",
-          "value": 3.73
+          "value": 3.79
         }
       ],
       "forecast": null
@@ -631,9 +626,9 @@
       "lon": -64.1380555555556,
       "lat": -23.2480555555556,
       "status": "ok",
-      "last_reading_date": "2026-12-22T20:00:00",
+      "last_reading_date": "2026-12-22T22:00:00",
       "days_since_reading": 0,
-      "level_m": 0.89,
+      "level_m": 0.88,
       "discharge_m3s": null,
       "rain_mm": 0,
       "temp_c": null,
@@ -726,7 +721,7 @@
         },
         {
           "date": "2026-12-22",
-          "value": 0.89
+          "value": 0.88
         }
       ],
       "forecast": null
@@ -1065,7 +1060,7 @@
       "lat": -22.7280555555556,
       "status": "ok",
       "last_reading_date": "2026-12-22T04:00:00",
-      "days_since_reading": 0,
+      "days_since_reading": 1,
       "level_m": 1.3,
       "discharge_m3s": null,
       "rain_mm": null,
@@ -1166,9 +1161,9 @@
       "level_m": 3.14,
       "discharge_m3s": null,
       "rain_mm": 0,
-      "temp_c": 24,
-      "wind_kmh": 6,
-      "humidity_pct": 33,
+      "temp_c": 22,
+      "wind_kmh": 10,
+      "humidity_pct": 40,
       "trend_variable": "level",
       "trend": "falling",
       "trend_change": -0.36,
@@ -1274,9 +1269,9 @@
       "lon": -58.61,
       "lat": -27.2891666666667,
       "status": "ok",
-      "last_reading_date": "2026-12-22T21:00:00",
+      "last_reading_date": "2026-12-22T23:00:00",
       "days_since_reading": 0,
-      "level_m": 8.87,
+      "level_m": 8.89,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -1284,7 +1279,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 8.45,
+      "trend_change": 8.46,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -1369,7 +1364,7 @@
         },
         {
           "date": "2026-12-22",
-          "value": 8.87
+          "value": 8.89
         }
       ],
       "forecast": null
@@ -1388,7 +1383,7 @@
       "lon": -58.6427777777778,
       "lat": -27.1180555555556,
       "status": "ok",
-      "last_reading_date": "2026-12-22T21:00:00",
+      "last_reading_date": "2026-12-22T23:00:00",
       "days_since_reading": 0,
       "level_m": 8.59,
       "discharge_m3s": null,
@@ -1501,9 +1496,9 @@
       "lon": -64.3691666666667,
       "lat": -22.7263888888889,
       "status": "ok",
-      "last_reading_date": "2026-12-22T16:00:00",
+      "last_reading_date": "2026-12-22T20:00:00",
       "days_since_reading": 0,
-      "level_m": 1.34,
+      "level_m": 1.33,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -1511,7 +1506,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "falling",
-      "trend_change": -0.62,
+      "trend_change": -0.63,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -1596,7 +1591,7 @@
         },
         {
           "date": "2026-12-22",
-          "value": 1.34
+          "value": 1.33
         }
       ],
       "forecast": null
@@ -1841,7 +1836,7 @@
       "lon": -64.6527777777778,
       "lat": -22.1902777777778,
       "status": "ok",
-      "last_reading_date": "2026-12-22T16:00:00",
+      "last_reading_date": "2026-12-22T20:00:00",
       "days_since_reading": 0,
       "level_m": -0.07,
       "discharge_m3s": null,
@@ -1958,14 +1953,14 @@
       "lon": -64.4636111111111,
       "lat": -22.4925,
       "status": "ok",
-      "last_reading_date": "2026-12-22T12:00:00",
+      "last_reading_date": "2026-12-22T20:00:00",
       "days_since_reading": 0,
       "level_m": 2.09,
       "discharge_m3s": null,
       "rain_mm": 0,
       "temp_c": 51,
       "wind_kmh": 61,
-      "humidity_pct": 19,
+      "humidity_pct": 12,
       "trend_variable": "level",
       "trend": "steady",
       "trend_change": 0,
@@ -2173,9 +2168,9 @@
       "lon": -64.9613888888889,
       "lat": -22.2486111111111,
       "status": "ok",
-      "last_reading_date": "2026-12-22T16:00:00",
+      "last_reading_date": "2026-12-22T20:00:00",
       "days_since_reading": 0,
-      "level_m": 0.73,
+      "level_m": 0.72,
       "discharge_m3s": null,
       "rain_mm": 0,
       "temp_c": null,
@@ -2183,7 +2178,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 0.07,
+      "trend_change": 0.06,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -2268,7 +2263,7 @@
         },
         {
           "date": "2026-12-22",
-          "value": 0.73
+          "value": 0.72
         }
       ],
       "forecast": null
@@ -2286,9 +2281,9 @@
       "lon": -54.58,
       "lat": -25.5933333333333,
       "status": "ok",
-      "last_reading_date": "2026-12-22T21:00:00",
+      "last_reading_date": "2026-12-22T23:00:00",
       "days_since_reading": 0,
-      "level_m": 32.94,
+      "level_m": 32.99,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -2296,7 +2291,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 10.75,
+      "trend_change": 10.77,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -2353,7 +2348,7 @@
         },
         {
           "date": "2026-12-22",
-          "value": 32.94
+          "value": 32.99
         }
       ],
       "forecast": null
@@ -2584,64 +2579,7 @@
           "value": 8.99
         }
       ],
-      "forecast": {
-        "issued": "2026-12-22T12:00:00Z",
-        "tendencia": "crece",
-        "alert_level_m": 5.35,
-        "evacuation_level_m": 6,
-        "low_water_level_m": 1.4,
-        "points": [
-          {
-            "date": "2026-12-23",
-            "lower": 9.1,
-            "upper": 9.33,
-            "central": 9.21
-          },
-          {
-            "date": "2026-12-24",
-            "lower": 9.31,
-            "upper": 9.69,
-            "central": 9.5
-          },
-          {
-            "date": "2026-12-25",
-            "lower": 9.49,
-            "upper": 10.03,
-            "central": 9.76
-          },
-          {
-            "date": "2026-12-26",
-            "upper": 10.34,
-            "central": 9.99,
-            "lower": 9.64
-          },
-          {
-            "date": "2026-12-27",
-            "central": 10.21,
-            "upper": 10.64,
-            "lower": 9.78
-          },
-          {
-            "date": "2026-12-28",
-            "central": 10.38,
-            "upper": 10.9,
-            "lower": 9.86
-          },
-          {
-            "date": "2026-12-29",
-            "lower": 9.91,
-            "central": 10.51,
-            "upper": 11.11
-          },
-          {
-            "date": "2026-12-30",
-            "lower": 9.96,
-            "central": 10.65,
-            "upper": 11.33
-          }
-        ],
-        "source": "INA modelo \"tabprono_central\" (Pronósticos hidrométricos)"
-      }
+      "forecast": null
     },
     {
       "agency": "INA",
@@ -2755,64 +2693,7 @@
           "value": 9.3
         }
       ],
-      "forecast": {
-        "issued": "2026-12-22T12:00:00Z",
-        "tendencia": "crece",
-        "alert_level_m": 7.8,
-        "evacuation_level_m": 8.3,
-        "low_water_level_m": 1.6,
-        "points": [
-          {
-            "date": "2026-12-23",
-            "lower": 9.43,
-            "central": 9.5,
-            "upper": 9.58
-          },
-          {
-            "date": "2026-12-24",
-            "lower": 9.58,
-            "central": 9.71,
-            "upper": 9.83
-          },
-          {
-            "date": "2026-12-25",
-            "lower": 9.76,
-            "central": 9.94,
-            "upper": 10.13
-          },
-          {
-            "date": "2026-12-26",
-            "lower": 9.94,
-            "central": 10.19,
-            "upper": 10.44
-          },
-          {
-            "date": "2026-12-27",
-            "lower": 10.07,
-            "central": 10.4,
-            "upper": 10.73
-          },
-          {
-            "date": "2026-12-28",
-            "lower": 10.16,
-            "central": 10.57,
-            "upper": 10.98
-          },
-          {
-            "date": "2026-12-29",
-            "lower": 10.23,
-            "central": 10.73,
-            "upper": 11.22
-          },
-          {
-            "date": "2026-12-30",
-            "lower": 10.26,
-            "central": 10.84,
-            "upper": 11.41
-          }
-        ],
-        "source": "INA modelo \"tabprono_central\" (Pronósticos hidrométricos)"
-      }
+      "forecast": null
     },
     {
       "agency": "INA",
@@ -3230,34 +3111,7 @@
           "value": 8.08
         }
       ],
-      "forecast": {
-        "issued": "2026-12-22T03:00:00Z",
-        "tendencia": "crece",
-        "alert_level_m": 6.5,
-        "evacuation_level_m": 7,
-        "low_water_level_m": 1.83,
-        "points": [
-          {
-            "date": "2026-12-22",
-            "central": 8.08,
-            "lower": 8.08,
-            "upper": 8.08
-          },
-          {
-            "date": "2026-12-29",
-            "upper": 8.5,
-            "central": 8.35,
-            "lower": 7.9
-          },
-          {
-            "date": "2027-01-05",
-            "central": 7.82,
-            "lower": 7.6,
-            "upper": 8.4
-          }
-        ],
-        "source": "INA modelo \"tabprono_central\" (Pronósticos hidrométricos)"
-      }
+      "forecast": null
     },
     {
       "agency": "INA",
@@ -3372,34 +3226,7 @@
           "value": 7.85
         }
       ],
-      "forecast": {
-        "issued": "2026-12-22T03:00:00Z",
-        "tendencia": "crece",
-        "alert_level_m": 6,
-        "evacuation_level_m": 6.5,
-        "low_water_level_m": 1.93,
-        "points": [
-          {
-            "date": "2026-12-22",
-            "lower": 7.85,
-            "central": 7.85,
-            "upper": 7.85
-          },
-          {
-            "date": "2026-12-29",
-            "lower": 7.9,
-            "central": 8.28,
-            "upper": 8.5
-          },
-          {
-            "date": "2027-01-05",
-            "lower": 7.6,
-            "central": 7.85,
-            "upper": 8.4
-          }
-        ],
-        "source": "INA modelo \"tabprono_central\" (Pronósticos hidrométricos)"
-      }
+      "forecast": null
     },
     {
       "agency": "INA",
@@ -3414,7 +3241,7 @@
       "lon": -58.5697222222222,
       "lat": -27.5105555555556,
       "status": "ok",
-      "last_reading_date": "2026-12-22T20:00:00",
+      "last_reading_date": "2026-12-22T22:00:00",
       "days_since_reading": 0,
       "level_m": 4.09,
       "discharge_m3s": null,
@@ -4660,9 +4487,9 @@
       "lon": -54.4983333333333,
       "lat": -26.355,
       "status": "ok",
-      "last_reading_date": "2026-12-22T16:00:00",
+      "last_reading_date": "2026-12-22T20:00:00",
       "days_since_reading": 0,
-      "level_m": 1.87,
+      "level_m": 1.82,
       "discharge_m3s": null,
       "rain_mm": 0,
       "temp_c": null,
@@ -4670,7 +4497,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "steady",
-      "trend_change": 0.01,
+      "trend_change": -0.01,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -4755,7 +4582,7 @@
         },
         {
           "date": "2026-12-22",
-          "value": 1.87
+          "value": 1.82
         }
       ],
       "forecast": null
