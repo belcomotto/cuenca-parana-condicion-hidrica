@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T04:33:42.277Z",
+  "generatedAt": "2027-01-02T11:55:32.013Z",
   "totalStations": 60,
   "droppedNotTransmitting": 6,
   "byRiver": {
@@ -25,9 +25,9 @@
     "hydrological_state": 6
   },
   "byTrend": {
-    "rising": 42,
+    "rising": 39,
     "falling": 11,
-    "steady": 7
+    "steady": 10
   },
   "byAgency": {
     "INA": 44,
@@ -61,9 +61,9 @@
       "lon": -58.1619444444444,
       "lat": -26.1830555555556,
       "status": "ok",
-      "last_reading_date": "2027-01-01T20:00:00",
+      "last_reading_date": "2027-01-02T04:00:00",
       "days_since_reading": 0,
-      "level_m": 10.87,
+      "level_m": 10.88,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -71,7 +71,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 3.51,
+      "trend_change": 3.58,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -157,6 +157,10 @@
         {
           "date": "2027-01-01",
           "value": 10.87
+        },
+        {
+          "date": "2027-01-02",
+          "value": 10.88
         }
       ],
       "forecast": null
@@ -174,9 +178,9 @@
       "lon": -57.6502777777778,
       "lat": -25.3719444444444,
       "status": "ok",
-      "last_reading_date": "2027-01-01T20:00:00",
+      "last_reading_date": "2027-01-02T04:00:00",
       "days_since_reading": 0,
-      "level_m": 9.81,
+      "level_m": 9.8,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -184,7 +188,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 2.52,
+      "trend_change": 2.54,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -270,6 +274,10 @@
         {
           "date": "2027-01-01",
           "value": 9.81
+        },
+        {
+          "date": "2027-01-02",
+          "value": 9.8
         }
       ],
       "forecast": null
@@ -287,9 +295,9 @@
       "lon": -54.4213888888889,
       "lat": -25.6766666666667,
       "status": "ok",
-      "last_reading_date": "2027-01-01T20:00:00",
+      "last_reading_date": "2027-01-02T04:00:00",
       "days_since_reading": 0,
-      "level_m": 0.77,
+      "level_m": 0.9,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -297,7 +305,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "falling",
-      "trend_change": -0.4,
+      "trend_change": -0.48,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -383,6 +391,10 @@
         {
           "date": "2027-01-01",
           "value": 0.77
+        },
+        {
+          "date": "2027-01-02",
+          "value": 0.9
         }
       ],
       "forecast": null
@@ -402,9 +414,9 @@
       "lon": -53.995,
       "lat": -25.5905555555556,
       "status": "ok",
-      "last_reading_date": "2027-01-01T20:00:00",
+      "last_reading_date": "2027-01-02T04:00:00",
       "days_since_reading": 0,
-      "level_m": 1.22,
+      "level_m": 1.16,
       "discharge_m3s": 1674.92,
       "rain_mm": 0,
       "temp_c": null,
@@ -412,7 +424,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "falling",
-      "trend_change": -0.4,
+      "trend_change": -0.42,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -498,6 +510,10 @@
         {
           "date": "2027-01-01",
           "value": 1.22
+        },
+        {
+          "date": "2027-01-02",
+          "value": 1.16
         }
       ],
       "forecast": null
@@ -517,7 +533,7 @@
       "lon": -59.3625,
       "lat": -26.3341666666667,
       "status": "ok",
-      "last_reading_date": "2027-01-01T21:00:00",
+      "last_reading_date": "2027-01-02T05:00:00",
       "days_since_reading": 0,
       "level_m": 3.17,
       "discharge_m3s": null,
@@ -631,9 +647,9 @@
       "lon": -64.1380555555556,
       "lat": -23.2480555555556,
       "status": "ok",
-      "last_reading_date": "2027-01-01T22:00:00",
+      "last_reading_date": "2027-01-02T07:00:00",
       "days_since_reading": 0,
-      "level_m": 1.17,
+      "level_m": 1.15,
       "discharge_m3s": null,
       "rain_mm": 0,
       "temp_c": null,
@@ -641,7 +657,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 0.13,
+      "trend_change": 0.2,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -726,7 +742,11 @@
         },
         {
           "date": "2027-01-01",
-          "value": 1.17
+          "value": 1.16
+        },
+        {
+          "date": "2027-01-02",
+          "value": 1.15
         }
       ],
       "forecast": null
@@ -745,9 +765,9 @@
       "lon": -60.1280555555556,
       "lat": -25.6511111111111,
       "status": "ok",
-      "last_reading_date": "2027-01-01T20:00:00",
+      "last_reading_date": "2027-01-02T04:00:00",
       "days_since_reading": 0,
-      "level_m": 1.41,
+      "level_m": 1.53,
       "discharge_m3s": null,
       "rain_mm": 0,
       "temp_c": null,
@@ -755,7 +775,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "falling",
-      "trend_change": -0.49,
+      "trend_change": -0.45,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -841,6 +861,10 @@
         {
           "date": "2027-01-01",
           "value": 1.41
+        },
+        {
+          "date": "2027-01-02",
+          "value": 1.53
         }
       ],
       "forecast": null
@@ -959,12 +983,12 @@
       "lon": -64.3647222222222,
       "lat": -22.725,
       "status": "ok",
-      "last_reading_date": "2027-01-01T16:00:00",
+      "last_reading_date": "2027-01-02T00:00:00",
       "days_since_reading": 0,
       "level_m": null,
       "discharge_m3s": null,
       "rain_mm": 0,
-      "temp_c": 25,
+      "temp_c": 23,
       "wind_kmh": 1,
       "humidity_pct": 0,
       "trend_variable": "temperature",
@@ -1055,6 +1079,10 @@
         {
           "date": "2027-01-01",
           "value": 25
+        },
+        {
+          "date": "2027-01-02",
+          "value": 23
         }
       ],
       "forecast": null
@@ -1137,17 +1165,17 @@
       "lon": -62.5236111111111,
       "lat": -22.3775,
       "status": "ok",
-      "last_reading_date": "2027-01-01T20:00:00",
+      "last_reading_date": "2027-01-02T04:00:00",
       "days_since_reading": 0,
-      "level_m": 4,
+      "level_m": 4.09,
       "discharge_m3s": null,
       "rain_mm": 0,
-      "temp_c": 17,
-      "wind_kmh": 0,
-      "humidity_pct": 66,
+      "temp_c": 16,
+      "wind_kmh": 2,
+      "humidity_pct": 69,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 0.42,
+      "trend_change": 0.63,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -1233,6 +1261,10 @@
         {
           "date": "2027-01-01",
           "value": 4
+        },
+        {
+          "date": "2027-01-02",
+          "value": 4.09
         }
       ],
       "forecast": null
@@ -1250,9 +1282,9 @@
       "lon": -58.61,
       "lat": -27.2891666666667,
       "status": "ok",
-      "last_reading_date": "2027-01-01T22:00:00",
+      "last_reading_date": "2027-01-02T07:00:00",
       "days_since_reading": 0,
-      "level_m": 8.97,
+      "level_m": 8.95,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -1260,7 +1292,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 2.23,
+      "trend_change": 2.18,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -1345,7 +1377,11 @@
         },
         {
           "date": "2027-01-01",
-          "value": 8.97
+          "value": 8.96
+        },
+        {
+          "date": "2027-01-02",
+          "value": 8.95
         }
       ],
       "forecast": null
@@ -1364,7 +1400,7 @@
       "lon": -58.6427777777778,
       "lat": -27.1180555555556,
       "status": "ok",
-      "last_reading_date": "2027-01-01T22:00:00",
+      "last_reading_date": "2027-01-02T07:00:00",
       "days_since_reading": 0,
       "level_m": 8.95,
       "discharge_m3s": null,
@@ -1374,7 +1410,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 2.35,
+      "trend_change": 2.34,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -1460,6 +1496,10 @@
         {
           "date": "2027-01-01",
           "value": 8.95
+        },
+        {
+          "date": "2027-01-02",
+          "value": 8.95
         }
       ],
       "forecast": null
@@ -1477,9 +1517,9 @@
       "lon": -64.3691666666667,
       "lat": -22.7263888888889,
       "status": "ok",
-      "last_reading_date": "2027-01-01T20:00:00",
+      "last_reading_date": "2027-01-02T04:00:00",
       "days_since_reading": 0,
-      "level_m": 1.78,
+      "level_m": 1.76,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -1487,7 +1527,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 0.38,
+      "trend_change": 0.3,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -1573,6 +1613,10 @@
         {
           "date": "2027-01-01",
           "value": 1.78
+        },
+        {
+          "date": "2027-01-02",
+          "value": 1.76
         }
       ],
       "forecast": null
@@ -1591,7 +1635,7 @@
       "lat": -25.875,
       "status": "ok",
       "last_reading_date": "2026-12-29T08:00:00",
-      "days_since_reading": 3,
+      "days_since_reading": 4,
       "level_m": 9.58,
       "discharge_m3s": null,
       "rain_mm": null,
@@ -1691,7 +1735,7 @@
       "lon": -59.4997222222222,
       "lat": -24.7469444444444,
       "status": "ok",
-      "last_reading_date": "2027-01-01T20:00:00",
+      "last_reading_date": "2027-01-02T04:00:00",
       "days_since_reading": 0,
       "level_m": 1.25,
       "discharge_m3s": null,
@@ -1701,7 +1745,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "steady",
-      "trend_change": 0,
+      "trend_change": 0.01,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -1787,6 +1831,10 @@
         {
           "date": "2027-01-01",
           "value": 1.25
+        },
+        {
+          "date": "2027-01-02",
+          "value": 1.25
         }
       ],
       "forecast": null
@@ -1805,9 +1853,9 @@
       "lon": -64.6527777777778,
       "lat": -22.1902777777778,
       "status": "ok",
-      "last_reading_date": "2027-01-01T20:00:00",
+      "last_reading_date": "2027-01-02T04:00:00",
       "days_since_reading": 0,
-      "level_m": 0.27,
+      "level_m": 0.26,
       "discharge_m3s": null,
       "rain_mm": 0,
       "temp_c": null,
@@ -1815,7 +1863,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 0.33,
+      "trend_change": 0.32,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -1901,6 +1949,10 @@
         {
           "date": "2027-01-01",
           "value": 0.27
+        },
+        {
+          "date": "2027-01-02",
+          "value": 0.26
         }
       ],
       "forecast": null
@@ -1922,14 +1974,14 @@
       "lon": -64.4636111111111,
       "lat": -22.4925,
       "status": "ok",
-      "last_reading_date": "2027-01-01T08:00:00",
+      "last_reading_date": "2027-01-02T00:00:00",
       "days_since_reading": 0,
       "level_m": 2.09,
       "discharge_m3s": null,
       "rain_mm": 0,
-      "temp_c": 41,
-      "wind_kmh": 57,
-      "humidity_pct": 9,
+      "temp_c": 44,
+      "wind_kmh": 61,
+      "humidity_pct": 10,
       "trend_variable": "level",
       "trend": "steady",
       "trend_change": 0,
@@ -2006,6 +2058,10 @@
         {
           "date": "2027-01-01",
           "value": 2.09
+        },
+        {
+          "date": "2027-01-02",
+          "value": 2.09
         }
       ],
       "forecast": null
@@ -2023,9 +2079,9 @@
       "lon": -64.1947222222222,
       "lat": -23.1438888888889,
       "status": "ok",
-      "last_reading_date": "2027-01-01T20:00:00",
+      "last_reading_date": "2027-01-02T04:00:00",
       "days_since_reading": 0,
-      "level_m": 1.31,
+      "level_m": 1.25,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -2033,7 +2089,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 0.45,
+      "trend_change": 0.58,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -2119,6 +2175,10 @@
         {
           "date": "2027-01-01",
           "value": 1.31
+        },
+        {
+          "date": "2027-01-02",
+          "value": 1.25
         }
       ],
       "forecast": null
@@ -2137,9 +2197,9 @@
       "lon": -64.9613888888889,
       "lat": -22.2486111111111,
       "status": "ok",
-      "last_reading_date": "2027-01-01T20:00:00",
+      "last_reading_date": "2027-01-02T00:00:00",
       "days_since_reading": 0,
-      "level_m": 0.57,
+      "level_m": 0.56,
       "discharge_m3s": null,
       "rain_mm": 0,
       "temp_c": null,
@@ -2233,6 +2293,10 @@
         {
           "date": "2027-01-01",
           "value": 0.57
+        },
+        {
+          "date": "2027-01-02",
+          "value": 0.56
         }
       ],
       "forecast": null
@@ -2250,9 +2314,9 @@
       "lon": -54.58,
       "lat": -25.5933333333333,
       "status": "ok",
-      "last_reading_date": "2027-01-01T22:00:00",
+      "last_reading_date": "2027-01-02T07:00:00",
       "days_since_reading": 0,
-      "level_m": 22.42,
+      "level_m": 22.49,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -2260,7 +2324,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "falling",
-      "trend_change": -2.08,
+      "trend_change": -3.07,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -2345,7 +2409,11 @@
         },
         {
           "date": "2027-01-01",
-          "value": 22.42
+          "value": 22.48
+        },
+        {
+          "date": "2027-01-02",
+          "value": 22.49
         }
       ],
       "forecast": null
@@ -2363,9 +2431,9 @@
       "lon": -58.3591666666667,
       "lat": -26.4077777777778,
       "status": "ok",
-      "last_reading_date": "2027-01-01T20:00:00",
+      "last_reading_date": "2027-01-02T04:00:00",
       "days_since_reading": 0,
-      "level_m": 7.96,
+      "level_m": 7.97,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -2373,7 +2441,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 3.32,
+      "trend_change": 3.37,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -2459,6 +2527,10 @@
         {
           "date": "2027-01-01",
           "value": 7.96
+        },
+        {
+          "date": "2027-01-02",
+          "value": 7.97
         }
       ],
       "forecast": null
@@ -2582,56 +2654,56 @@
           {
             "date": "2027-01-01",
             "upper": 10.2,
-            "lower": 9.63,
-            "central": 9.74
+            "central": 9.74,
+            "lower": 9.27
           },
           {
             "date": "2027-01-02",
-            "upper": 9.95,
-            "lower": 9.54,
-            "central": 9.75
+            "upper": 10.2,
+            "central": 9.75,
+            "lower": 9.27
           },
           {
             "date": "2027-01-03",
-            "upper": 9.98,
             "lower": 9.44,
-            "central": 9.71
+            "central": 9.71,
+            "upper": 9.98
           },
           {
             "date": "2027-01-04",
             "lower": 9.33,
-            "central": 9.65,
-            "upper": 9.97
+            "upper": 10.11,
+            "central": 9.65
           },
           {
             "date": "2027-01-05",
-            "upper": 9.92,
+            "upper": 10.03,
             "central": 9.57,
             "lower": 9.09
           },
           {
             "date": "2027-01-06",
-            "lower": 8.99,
+            "upper": 9.94,
             "central": 9.48,
-            "upper": 9.87
+            "lower": 8.99
           },
           {
             "date": "2027-01-07",
-            "lower": 8.93,
+            "upper": 9.84,
             "central": 9.37,
-            "upper": 9.79
+            "lower": 8.88
           },
           {
             "date": "2027-01-08",
-            "lower": 8.78,
+            "upper": 9.73,
             "central": 9.25,
-            "upper": 9.7
+            "lower": 8.76
           },
           {
             "date": "2027-01-09",
-            "upper": 9.61,
             "lower": 8.64,
-            "central": 9.13
+            "central": 9.13,
+            "upper": 9.61
           }
         ],
         "source": "INA modelo \"tabprono_central\" (Pronósticos hidrométricos)"
@@ -2747,64 +2819,64 @@
       ],
       "forecast": {
         "issued": "2027-01-01T12:00:00Z",
-        "tendencia": "crece",
+        "tendencia": "baja",
         "alert_level_m": 7.8,
         "evacuation_level_m": 8.3,
         "low_water_level_m": 1.6,
         "points": [
           {
             "date": "2027-01-01",
-            "lower": 10.69,
             "upper": 11.16,
+            "lower": 10.34,
             "central": 10.76
           },
           {
             "date": "2027-01-02",
-            "upper": 10.94,
+            "upper": 11.24,
             "lower": 10.73,
             "central": 10.84
           },
           {
             "date": "2027-01-03",
+            "upper": 11.31,
             "lower": 10.78,
-            "central": 10.91,
-            "upper": 11.05
+            "central": 10.91
           },
           {
             "date": "2027-01-04",
-            "lower": 10.56,
-            "central": 10.97,
-            "upper": 11.12
+            "upper": 11.12,
+            "lower": 10.81,
+            "central": 10.97
           },
           {
             "date": "2027-01-05",
-            "upper": 11.17,
             "central": 11,
+            "upper": 11.4,
             "lower": 10.6
           },
           {
             "date": "2027-01-06",
             "lower": 10.63,
-            "central": 11.04,
-            "upper": 11.22
+            "upper": 11.43,
+            "central": 11.04
           },
           {
             "date": "2027-01-07",
-            "lower": 10.85,
-            "central": 11.05,
-            "upper": 11.25
+            "lower": 10.65,
+            "upper": 11.44,
+            "central": 11.05
           },
           {
             "date": "2027-01-08",
+            "lower": 10.63,
             "upper": 11.43,
-            "lower": 10.82,
             "central": 11.03
           },
           {
             "date": "2027-01-09",
-            "upper": 11.21,
             "central": 10.98,
-            "lower": 10.58
+            "lower": 10.76,
+            "upper": 11.38
           }
         ],
         "source": "INA modelo \"tabprono_central\" (Pronósticos hidrométricos)"
@@ -3256,8 +3328,8 @@
           {
             "date": "2026-12-31",
             "upper": 8.38,
-            "central": 8.38,
-            "lower": 8.38
+            "lower": 8.38,
+            "central": 8.38
           },
           {
             "date": "2027-01-05",
@@ -3267,9 +3339,9 @@
           },
           {
             "date": "2027-01-12",
-            "upper": 7.65,
+            "lower": 6.85,
             "central": 7.14,
-            "lower": 6.85
+            "upper": 7.65
           }
         ],
         "source": "INA modelo \"tabprono_central\" (Pronósticos hidrométricos)"
@@ -3405,9 +3477,9 @@
           },
           {
             "date": "2027-01-12",
-            "lower": 6.85,
             "upper": 7.65,
-            "central": 7.16
+            "central": 7.16,
+            "lower": 6.85
           }
         ],
         "source": "INA modelo \"tabprono_central\" (Pronósticos hidrométricos)"
@@ -3426,7 +3498,7 @@
       "lon": -58.5697222222222,
       "lat": -27.5105555555556,
       "status": "ok",
-      "last_reading_date": "2027-01-01T22:00:00",
+      "last_reading_date": "2027-01-02T06:00:00",
       "days_since_reading": 0,
       "level_m": 3.74,
       "discharge_m3s": null,
@@ -3436,7 +3508,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 1.1,
+      "trend_change": 1.09,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -3521,6 +3593,10 @@
         },
         {
           "date": "2027-01-01",
+          "value": 3.74
+        },
+        {
+          "date": "2027-01-02",
           "value": 3.74
         }
       ],
@@ -4413,9 +4489,9 @@
       "lon": -54.5883333333333,
       "lat": -26.4858333333333,
       "status": "ok",
-      "last_reading_date": "2027-01-01T16:00:00",
+      "last_reading_date": "2027-01-02T04:00:00",
       "days_since_reading": 0,
-      "level_m": 1.24,
+      "level_m": 1.23,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -4423,7 +4499,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "falling",
-      "trend_change": -0.23,
+      "trend_change": -0.15,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -4508,7 +4584,11 @@
         },
         {
           "date": "2027-01-01",
-          "value": 1.24
+          "value": 1.22
+        },
+        {
+          "date": "2027-01-02",
+          "value": 1.23
         }
       ],
       "forecast": null
@@ -4636,9 +4716,9 @@
       "lon": -54.4983333333333,
       "lat": -26.355,
       "status": "ok",
-      "last_reading_date": "2027-01-01T20:00:00",
+      "last_reading_date": "2027-01-02T04:00:00",
       "days_since_reading": 0,
-      "level_m": 1.13,
+      "level_m": 1.09,
       "discharge_m3s": null,
       "rain_mm": 0,
       "temp_c": null,
@@ -4646,7 +4726,7 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "falling",
-      "trend_change": -0.66,
+      "trend_change": -0.59,
       "trend_window_days": 21,
       "trend_history": [
         {
@@ -4732,6 +4812,10 @@
         {
           "date": "2027-01-01",
           "value": 1.13
+        },
+        {
+          "date": "2027-01-02",
+          "value": 1.09
         }
       ],
       "forecast": null
@@ -5081,9 +5165,9 @@
       "lon": -58.3,
       "lat": -20.227,
       "status": "ok",
-      "last_reading_date": "2026-12-31",
-      "days_since_reading": 2,
-      "level_m": 4.97,
+      "last_reading_date": "2027-01-02",
+      "days_since_reading": 0,
+      "level_m": 4.95,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -5091,17 +5175,9 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 0.96,
+      "trend_change": 0.85,
       "trend_window_days": 21,
       "trend_history": [
-        {
-          "date": "2026-12-11",
-          "value": 3.95
-        },
-        {
-          "date": "2026-12-12",
-          "value": 4
-        },
         {
           "date": "2026-12-13",
           "value": 4.06
@@ -5177,6 +5253,14 @@
         {
           "date": "2026-12-31",
           "value": 4.97
+        },
+        {
+          "date": "2027-01-01",
+          "value": 4.97
+        },
+        {
+          "date": "2027-01-02",
+          "value": 4.95
         }
       ],
       "forecast": null,
@@ -5197,31 +5281,19 @@
       "lon": -54.612,
       "lat": -25.519,
       "status": "ok",
-      "last_reading_date": "2026-12-29",
-      "days_since_reading": 4,
-      "level_m": 28.67,
+      "last_reading_date": "2027-01-01",
+      "days_since_reading": 1,
+      "level_m": 23.61,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
       "wind_kmh": null,
       "humidity_pct": null,
       "trend_variable": "level",
-      "trend": "rising",
-      "trend_change": 7.42,
+      "trend": "steady",
+      "trend_change": 0.07,
       "trend_window_days": 21,
       "trend_history": [
-        {
-          "date": "2026-12-09",
-          "value": 21.37
-        },
-        {
-          "date": "2026-12-10",
-          "value": 21.7
-        },
-        {
-          "date": "2026-12-11",
-          "value": 23.37
-        },
         {
           "date": "2026-12-12",
           "value": 24.14
@@ -5293,6 +5365,18 @@
         {
           "date": "2026-12-29",
           "value": 28.67
+        },
+        {
+          "date": "2026-12-30",
+          "value": 27.31
+        },
+        {
+          "date": "2026-12-31",
+          "value": 25.45
+        },
+        {
+          "date": "2027-01-01",
+          "value": 23.61
         }
       ],
       "forecast": null,
@@ -5313,9 +5397,9 @@
       "lon": -57.43,
       "lat": -23.44,
       "status": "ok",
-      "last_reading_date": "2027-01-01",
-      "days_since_reading": 1,
-      "level_m": 9.02,
+      "last_reading_date": "2027-01-02",
+      "days_since_reading": 0,
+      "level_m": 8.87,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -5323,13 +5407,9 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 1.59,
+      "trend_change": 1.31,
       "trend_window_days": 21,
       "trend_history": [
-        {
-          "date": "2026-12-12",
-          "value": 7.42
-        },
         {
           "date": "2026-12-13",
           "value": 7.54
@@ -5409,6 +5489,10 @@
         {
           "date": "2027-01-01",
           "value": 9.02
+        },
+        {
+          "date": "2027-01-02",
+          "value": 8.87
         }
       ],
       "forecast": null,
@@ -5429,9 +5513,9 @@
       "lon": -55.886,
       "lat": -27.305,
       "status": "ok",
-      "last_reading_date": "2026-12-30",
-      "days_since_reading": 3,
-      "level_m": 10.19,
+      "last_reading_date": "2027-01-01",
+      "days_since_reading": 1,
+      "level_m": 10.18,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -5439,17 +5523,9 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "steady",
-      "trend_change": 0.19,
+      "trend_change": 0.29,
       "trend_window_days": 21,
       "trend_history": [
-        {
-          "date": "2026-12-10",
-          "value": 10.13
-        },
-        {
-          "date": "2026-12-11",
-          "value": 10
-        },
         {
           "date": "2026-12-12",
           "value": 9.94
@@ -5525,6 +5601,14 @@
         {
           "date": "2026-12-30",
           "value": 10.19
+        },
+        {
+          "date": "2026-12-31",
+          "value": 10.19
+        },
+        {
+          "date": "2027-01-01",
+          "value": 10.18
         }
       ],
       "forecast": null,
@@ -5545,9 +5629,9 @@
       "lon": -57.87083333,
       "lat": -21.0375,
       "status": "ok",
-      "last_reading_date": "2027-01-01",
-      "days_since_reading": 1,
-      "level_m": 6.44,
+      "last_reading_date": "2027-01-02",
+      "days_since_reading": 0,
+      "level_m": 6.38,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -5555,13 +5639,9 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 0.43,
+      "trend_change": 0.25,
       "trend_window_days": 21,
       "trend_history": [
-        {
-          "date": "2026-12-12",
-          "value": 5.92
-        },
         {
           "date": "2026-12-13",
           "value": 6.04
@@ -5641,6 +5721,10 @@
         {
           "date": "2027-01-01",
           "value": 6.44
+        },
+        {
+          "date": "2027-01-02",
+          "value": 6.38
         }
       ],
       "forecast": null,
@@ -5661,23 +5745,19 @@
       "lon": -57.9727067,
       "lat": -21.6246151,
       "status": "ok",
-      "last_reading_date": "2027-01-01",
-      "days_since_reading": 1,
-      "level_m": 6.63,
+      "last_reading_date": "2027-01-02",
+      "days_since_reading": 0,
+      "level_m": 6.51,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
       "wind_kmh": null,
       "humidity_pct": null,
       "trend_variable": "level",
-      "trend": "rising",
-      "trend_change": 0.44,
+      "trend": "steady",
+      "trend_change": 0.16,
       "trend_window_days": 21,
       "trend_history": [
-        {
-          "date": "2026-12-12",
-          "value": 6.09
-        },
         {
           "date": "2026-12-13",
           "value": 6.34
@@ -5757,6 +5837,10 @@
         {
           "date": "2027-01-01",
           "value": 6.63
+        },
+        {
+          "date": "2027-01-02",
+          "value": 6.51
         }
       ],
       "forecast": null,
@@ -5777,9 +5861,9 @@
       "lon": -58.567863,
       "lat": -27.287888,
       "status": "ok",
-      "last_reading_date": "2027-01-01",
-      "days_since_reading": 1,
-      "level_m": 9.98,
+      "last_reading_date": "2027-01-02",
+      "days_since_reading": 0,
+      "level_m": 9.9,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -5787,13 +5871,9 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 2.54,
+      "trend_change": 2.29,
       "trend_window_days": 21,
       "trend_history": [
-        {
-          "date": "2026-12-12",
-          "value": 7.36
-        },
         {
           "date": "2026-12-13",
           "value": 7.43
@@ -5873,6 +5953,10 @@
         {
           "date": "2027-01-01",
           "value": 9.98
+        },
+        {
+          "date": "2027-01-02",
+          "value": 9.9
         }
       ],
       "forecast": null,
@@ -5893,9 +5977,9 @@
       "lon": -58.55,
       "lat": -27.25,
       "status": "ok",
-      "last_reading_date": "2027-01-01",
-      "days_since_reading": 1,
-      "level_m": 8.85,
+      "last_reading_date": "2027-01-02",
+      "days_since_reading": 0,
+      "level_m": 8.76,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -5903,13 +5987,9 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 2.69,
+      "trend_change": 2.32,
       "trend_window_days": 21,
       "trend_history": [
-        {
-          "date": "2026-12-12",
-          "value": 5.9
-        },
         {
           "date": "2026-12-13",
           "value": 6.18
@@ -5989,6 +6069,10 @@
         {
           "date": "2027-01-01",
           "value": 8.85
+        },
+        {
+          "date": "2027-01-02",
+          "value": 8.76
         }
       ],
       "forecast": null,
@@ -6009,8 +6093,8 @@
       "lon": -62.51849,
       "lat": -22.4778,
       "status": "ok",
-      "last_reading_date": "2027-01-01",
-      "days_since_reading": 1,
+      "last_reading_date": "2027-01-02",
+      "days_since_reading": 0,
       "level_m": 3.44,
       "discharge_m3s": null,
       "rain_mm": null,
@@ -6018,14 +6102,10 @@
       "wind_kmh": null,
       "humidity_pct": null,
       "trend_variable": "level",
-      "trend": "falling",
-      "trend_change": -0.15,
+      "trend": "steady",
+      "trend_change": 0.06,
       "trend_window_days": 21,
       "trend_history": [
-        {
-          "date": "2026-12-10",
-          "value": 3.52
-        },
         {
           "date": "2026-12-11",
           "value": 3.46
@@ -6105,6 +6185,10 @@
         {
           "date": "2027-01-01",
           "value": 3.44
+        },
+        {
+          "date": "2027-01-02",
+          "value": 3.44
         }
       ],
       "forecast": null,
@@ -6125,9 +6209,9 @@
       "lon": -57.17,
       "lat": -24.1,
       "status": "ok",
-      "last_reading_date": "2027-01-01",
-      "days_since_reading": 1,
-      "level_m": 8.81,
+      "last_reading_date": "2027-01-02",
+      "days_since_reading": 0,
+      "level_m": 8.73,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -6135,13 +6219,9 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 2.38,
+      "trend_change": 2.25,
       "trend_window_days": 21,
       "trend_history": [
-        {
-          "date": "2026-12-07",
-          "value": 6.4
-        },
         {
           "date": "2026-12-08",
           "value": 6.48
@@ -6221,6 +6301,10 @@
         {
           "date": "2027-01-01",
           "value": 8.81
+        },
+        {
+          "date": "2027-01-02",
+          "value": 8.73
         }
       ],
       "forecast": null,
@@ -6241,9 +6325,9 @@
       "lon": -57.60194,
       "lat": -19.005,
       "status": "ok",
-      "last_reading_date": "2026-12-31",
-      "days_since_reading": 2,
-      "level_m": 1.41,
+      "last_reading_date": "2027-01-01",
+      "days_since_reading": 1,
+      "level_m": 1.4,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -6251,13 +6335,9 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "falling",
-      "trend_change": -0.08,
+      "trend_change": -0.1,
       "trend_window_days": 21,
       "trend_history": [
-        {
-          "date": "2026-12-11",
-          "value": 1.47
-        },
         {
           "date": "2026-12-12",
           "value": 1.49
@@ -6337,6 +6417,10 @@
         {
           "date": "2026-12-31",
           "value": 1.41
+        },
+        {
+          "date": "2027-01-01",
+          "value": 1.4
         }
       ],
       "forecast": null,
@@ -6357,9 +6441,9 @@
       "lon": -57.165856,
       "lat": -24.427809,
       "status": "ok",
-      "last_reading_date": "2027-01-01",
-      "days_since_reading": 1,
-      "level_m": 9.22,
+      "last_reading_date": "2027-01-02",
+      "days_since_reading": 0,
+      "level_m": 9.17,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -6367,13 +6451,9 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 2.51,
+      "trend_change": 2.08,
       "trend_window_days": 21,
       "trend_history": [
-        {
-          "date": "2026-12-09",
-          "value": 6.65
-        },
         {
           "date": "2026-12-10",
           "value": 6.71
@@ -6453,6 +6533,10 @@
         {
           "date": "2027-01-01",
           "value": 9.22
+        },
+        {
+          "date": "2027-01-02",
+          "value": 9.17
         }
       ],
       "forecast": null,
@@ -6473,8 +6557,8 @@
       "lon": -54.353,
       "lat": -24.032,
       "status": "ok",
-      "last_reading_date": "2027-01-01",
-      "days_since_reading": 1,
+      "last_reading_date": "2027-01-02",
+      "days_since_reading": 0,
       "level_m": 6.46,
       "discharge_m3s": null,
       "rain_mm": null,
@@ -6482,14 +6566,10 @@
       "wind_kmh": null,
       "humidity_pct": null,
       "trend_variable": "level",
-      "trend": "steady",
-      "trend_change": -0.07,
+      "trend": "falling",
+      "trend_change": -0.34,
       "trend_window_days": 21,
       "trend_history": [
-        {
-          "date": "2026-12-12",
-          "value": 6.49
-        },
         {
           "date": "2026-12-13",
           "value": 6.67
@@ -6569,6 +6649,10 @@
         {
           "date": "2027-01-01",
           "value": 6.46
+        },
+        {
+          "date": "2027-01-02",
+          "value": 6.46
         }
       ],
       "forecast": null,
@@ -6589,9 +6673,9 @@
       "lon": -56.35,
       "lat": -27.305,
       "status": "ok",
-      "last_reading_date": "2027-01-01",
-      "days_since_reading": 1,
-      "level_m": 9.76,
+      "last_reading_date": "2027-01-02",
+      "days_since_reading": 0,
+      "level_m": 9.75,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -6599,13 +6683,9 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "steady",
-      "trend_change": 0.14,
+      "trend_change": 0.13,
       "trend_window_days": 21,
       "trend_history": [
-        {
-          "date": "2026-12-11",
-          "value": 9.65
-        },
         {
           "date": "2026-12-12",
           "value": 9.6
@@ -6685,6 +6765,10 @@
         {
           "date": "2027-01-01",
           "value": 9.76
+        },
+        {
+          "date": "2027-01-02",
+          "value": 9.75
         }
       ],
       "forecast": null,
@@ -6705,23 +6789,19 @@
       "lon": -58.046136,
       "lat": -22.1346626,
       "status": "ok",
-      "last_reading_date": "2027-01-01",
-      "days_since_reading": 1,
-      "level_m": 6.85,
+      "last_reading_date": "2027-01-02",
+      "days_since_reading": 0,
+      "level_m": 6.72,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
       "wind_kmh": null,
       "humidity_pct": null,
       "trend_variable": "level",
-      "trend": "rising",
-      "trend_change": 0.42,
+      "trend": "steady",
+      "trend_change": 0.12,
       "trend_window_days": 21,
       "trend_history": [
-        {
-          "date": "2026-12-12",
-          "value": 6.42
-        },
         {
           "date": "2026-12-13",
           "value": 6.59
@@ -6801,6 +6881,10 @@
         {
           "date": "2027-01-01",
           "value": 6.85
+        },
+        {
+          "date": "2027-01-02",
+          "value": 6.72
         }
       ],
       "forecast": null,
@@ -6821,9 +6905,9 @@
       "lon": -57.575242,
       "lat": -25.506747,
       "status": "ok",
-      "last_reading_date": "2027-01-01",
-      "days_since_reading": 1,
-      "level_m": 9.43,
+      "last_reading_date": "2027-01-02",
+      "days_since_reading": 0,
+      "level_m": 9.44,
       "discharge_m3s": null,
       "rain_mm": null,
       "temp_c": null,
@@ -6831,13 +6915,9 @@
       "humidity_pct": null,
       "trend_variable": "level",
       "trend": "rising",
-      "trend_change": 2.63,
+      "trend_change": 2.48,
       "trend_window_days": 21,
       "trend_history": [
-        {
-          "date": "2026-12-12",
-          "value": 6.58
-        },
         {
           "date": "2026-12-13",
           "value": 6.74
@@ -6917,6 +6997,10 @@
         {
           "date": "2027-01-01",
           "value": 9.43
+        },
+        {
+          "date": "2027-01-02",
+          "value": 9.44
         }
       ],
       "forecast": null,
